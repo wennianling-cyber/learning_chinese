@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>中文学习软件 - 使用说明</title>
+    <style>
+        body {
+            font-family: "Microsoft YaHei", SimHei, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+            padding-left: 10px;
+            border-left: 4px solid #3498db;
+        }
+        h3 {
+            color: #555;
+            margin-top: 25px;
+        }
+        .feature-box {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            border-left: 4px solid #3498db;
+        }
+        .step {
+            background: #f8f9fa;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #dee2e6;
+        }
+        .warning {
+            background: #fff3cd;
+            color: #856404;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #ffeaa7;
+            margin: 15px 0;
+        }
+        .success {
+            background: #d4edda;
+            color: #155724;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #c3e6cb;
+            margin: 15px 0;
+        }
+        ul, ol {
+            padding-left: 25px;
+        }
+        li {
+            margin: 8px 0;
+        }
+        code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: "Courier New", monospace;
+        }
+        .screenshot {
+            text-align: center;
+            margin: 20px 0;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #dee2e6;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background: #f8f9fa;
+            font-weight: bold;
+        }
+        .button {
+            display: inline-block;
+            padding: 8px 16px;
+            background: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🌟 中文学习软件使用说明</h1>
+        
+        <div class="success">
+            <strong>欢迎使用中文学习软件！</strong><br>
+            这是一个专为学习中文汉字设计的桌面应用程序，具有直观的界面和强大的功能。
+        </div>
+
+        <h2>📋 快速开始</h2>
+        
+        <h3>1. 启动软件</h3>
+        <div class="step">
+            <strong>方法一：</strong>双击 <code>启动软件.bat</code> 文件
+        </div>
+        <div class="step">
+            <strong>方法二：</strong>运行 <code>python main.py</code> 命令
+        </div>
+
+        <h3>2. 首次使用</h3>
+        <ol>
+            <li>启动后会看到主界面，显示字库统计信息</li>
+            <li>点击"字库管理"开始添加汉字</li>
+            <li>添加几个汉字后，可以开始复习学习</li>
+        </ol>
+
+        <h2>🗂️ 字库管理功能</h2>
+        
+        <div class="feature-box">
+            <h3>添加新汉字</h3>
+            <ol>
+                <li>点击主界面的"字库管理"按钮</li>
+                <li>在字库管理窗口点击"添加新字"</li>
+                <li>填写以下信息：
+                    <ul>
+                        <li><strong>汉字：</strong>要学习的中文字符</li>
+                        <li><strong>拼音：</strong>汉字的读音（建议包含声调）</li>
+                        <li><strong>含义：</strong>汉字的解释或翻译</li>
+                        <li><strong>难度：</strong>选择1-5的难度等级</li>
+                    </ul>
+                </li>
+                <li>点击"保存"完成添加</li>
+            </ol>
+        </div>
+
+        <div class="feature-box">
+            <h3>编辑现有汉字</h3>
+            <ol>
+                <li>在字库列表中选择要修改的汉字</li>
+                <li>点击"编辑选中"按钮</li>
+                <li>修改信息后保存</li>
+            </ol>
+        </div>
+
+        <div class="feature-box">
+            <h3>删除汉字</h3>
+            <ol>
+                <li>选中要删除的汉字（可多选）</li>
+                <li>点击"删除选中"按钮</li>
+                <li>确认删除操作</li>
+            </ol>
+        </div>
+
+        <h2>📚 复习学习功能</h2>
+        
+        <div class="feature-box">
+            <h3>开始学习</h3>
+            <ol>
+                <li>确保字库中至少有一个汉字</li>
+                <li>点击主界面的"开始复习"按钮</li>
+                <li>系统会随机显示一个汉字</li>
+            </ol>
+        </div>
+
+        <div class="feature-box">
+            <h3>学习流程</h3>
+            <ol>
+                <li><strong>观察汉字：</strong>仔细观察显示的汉字</li>
+                <li><strong>思考回忆：</strong>尝试回忆其拼音和含义</li>
+                <li><strong>查看答案：</strong>点击"显示答案"按钮</li>
+                <li><strong>对比学习：</strong>对比自己的答案与正确答案</li>
+                <li><strong>继续学习：</strong>点击"下一个"学习新汉字</li>
+            </ol>
+        </div>
+
+        <h2>💾 数据管理</h2>
+        
+        <table>
+            <tr>
+                <th>文件名</th>
+                <th>说明</th>
+                <th>重要性</th>
+            </tr>
+            <tr>
+                <td><code>chinese_words.db</code></td>
+                <td>SQLite数据库文件，存储所有汉字数据</td>
+                <td>⭐⭐⭐⭐⭐</td>
+            </tr>
+            <tr>
+                <td><code>main.py</code></td>
+                <td>主程序文件</td>
+                <td>⭐⭐⭐⭐</td>
+            </tr>
+            <tr>
+                <td><code>config.ini</code></td>
+                <td>配置文件</td>
+                <td>⭐⭐⭐</td>
+            </tr>
+        </table>
+
+        <div class="warning">
+            <strong>重要提醒：</strong><br>
+            请定期备份 <code>chinese_words.db</code> 文件，这是您所有学习数据的存储位置！
+        </div>
+
+        <h2>🎯 学习建议</h2>
+        
+        <h3>初学者</h3>
+        <ul>
+            <li>从常用汉字开始添加（如：你、好、我、是）</li>
+            <li>设置难度等级为1，逐步增加难度</li>
+            <li>每次学习10-20个汉字</li>
+            <li>重复复习，加强记忆</li>
+        </ul>
+
+        <h3>进阶用户</h3>
+        <ul>
+            <li>按主题分类添加汉字（如：数字、颜色、动物）</li>
+            <li>利用难度等级进行分层学习</li>
+            <li>定期回顾低难度汉字</li>
+            <li>挑战高难度汉字</li>
+        </ul>
+
+        <h2>🔧 故障排除</h2>
+        
+        <h3>常见问题</h3>
+        
+        <div class="step">
+            <strong>问题：</strong>程序无法启动<br>
+            <strong>解决：</strong>
+            <ul>
+                <li>确保已安装Python 3.6或更高版本</li>
+                <li>检查文件路径是否正确</li>
+                <li>运行 <code>启动软件.bat</code> 查看错误信息</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <strong>问题：</strong>中文显示乱码<br>
+            <strong>解决：</strong>
+            <ul>
+                <li>确保系统支持中文显示</li>
+                <li>检查字体设置</li>
+                <li>确保文件编码为UTF-8</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <strong>问题：</strong>数据库错误<br>
+            <strong>解决：</strong>
+            <ul>
+                <li>检查程序目录的写入权限</li>
+                <li>如果数据库损坏，删除 <code>chinese_words.db</code> 重新运行</li>
+                <li>确保磁盘空间充足</li>
+            </ul>
+        </div>
+
+        <h2>📞 技术支持</h2>
+        
+        <p>如果您在使用过程中遇到问题，请：</p>
+        <ol>
+            <li>首先查阅本使用说明</li>
+            <li>运行 <code>test.py</code> 进行功能测试</li>
+            <li>检查错误日志信息</li>
+            <li>备份重要数据后尝试重新安装</li>
+        </ol>
+
+        <h2>🚀 更新计划</h2>
+        
+        <p>未来版本可能包含的功能：</p>
+        <ul>
+            <li>🎵 语音播放功能</li>
+            <li>✍️ 笔画顺序演示</li>
+            <li>📊 学习进度统计</li>
+            <li>📥 批量导入/导出功能</li>
+            <li>🌐 在线字典集成</li>
+            <li>👥 多用户支持</li>
+        </ul>
+
+        <div class="success">
+            <strong>感谢您使用中文学习软件！</strong><br>
+            希望这个工具能帮助您更好地学习中文汉字。祝您学习愉快！🎉
+        </div>
+    </div>
+</body>
+</html>
